@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import PDFEditorTool from '@/components/PDFEditorTool'
+import AiToolGate from '@/components/AiToolGate'
 import ToolPageContent from '@/components/ToolPageContent'
 import JsonLd from '@/components/JsonLd'
 import { toolsContent } from '@/lib/tools-content'
@@ -11,7 +12,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/edit-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/edit-pdf', 'en-US': 'https://vorzapdf.com/en/tools/edit-pdf' },
   },
   openGraph: {
     title: tool.title,
@@ -57,7 +57,7 @@ export default function EditPDFPage() {
   return (
     <>
       <JsonLd data={[howToSchema, faqSchema, breadcrumbSchema]} />
-      <PDFEditorTool />
+      <AiToolGate><PDFEditorTool /></AiToolGate>
       <div className="max-w-4xl mx-auto px-4">
         <ToolPageContent content={tool} />
       </div>

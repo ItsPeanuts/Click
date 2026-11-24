@@ -3,12 +3,11 @@ import HomePageContent from '@/components/HomePageContent'
 import JsonLd from '@/components/JsonLd'
 
 export const metadata: Metadata = {
-  title: 'VorzaPDF — Bewerk & converteer PDFs met AI',
+  title: 'PDF bewerken, samenvoegen en comprimeren met AI | VorzaPDF',
   description:
     'PDF samenvoegen, comprimeren, converteren en bewerken met AI. Snel, veilig en gratis. De beste PDF-tools voor Nederland.',
   alternates: {
     canonical: 'https://vorzapdf.com',
-    languages: { 'nl-NL': 'https://vorzapdf.com', 'en-US': 'https://vorzapdf.com/en' },
   },
 }
 
@@ -39,9 +38,25 @@ export default function HomePage() {
       'PDF samenvoegen, comprimeren, converteren en bewerken met AI. Snel, veilig en gratis.',
   }
 
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      ['Zijn de PDF-tools gratis?', 'Ja, je kunt elke dag gratis een bestand verwerken. Voor onbeperkt gebruik is er een voordelig abonnement of een creditbundel.'],
+      ['Worden mijn bestanden bewaard?', 'Nee. Bestanden worden na verwerking automatisch verwijderd (standaard binnen 24 uur) en op servers in de EU verwerkt.'],
+      ['Wat kan de AI-editor?', 'Tekst vervangen, toevoegen of verwijderen, afbeeldingen plaatsen en documenten samenvatten, gewoon door te beschrijven wat je wilt in gewone taal.'],
+      ['Heb ik een account nodig?', 'Nee, de tools werken zonder registratie. Een account is alleen nodig voor een betaald of zakelijk abonnement.'],
+      ['Kan ik VorzaPDF zakelijk gebruiken?', 'Ja, er zijn team- en organisatie-abonnementen met facturatie op bedrijfsnaam, btw-verlegging en een AVG-verwerkersovereenkomst.'],
+    ].map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  }
+
   return (
     <>
-      <JsonLd data={[organizationSchema, softwareSchema]} />
+      <JsonLd data={[organizationSchema, softwareSchema, faqSchema]} />
       <HomePageContent />
     </>
   )

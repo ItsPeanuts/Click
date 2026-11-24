@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/doc-to-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/doc-to-pdf', 'en-US': 'https://vorzapdf.com/en/tools/doc-to-pdf' },
   },
   openGraph: {
     title: tool.title,
@@ -61,8 +60,8 @@ export default function DocToPdfPage() {
         <ToolUploader
           toolId="doc-to-pdf"
           title={tool.h1}
-          description="Converteer facturen en tekstdocumenten (.txt, .html) naar PDF."
-          accept=".txt,.html,text/plain,text/html"
+          description="Converteer Word-documenten (.docx, .doc), tekstbestanden en HTML naar PDF — met behoud van opmaak."
+          accept=".docx,.doc,.odt,.rtf,.txt,.html,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword,text/plain,text/html"
           actionLabel="Converteren naar PDF"
           outputLabel="Download PDF"
         />

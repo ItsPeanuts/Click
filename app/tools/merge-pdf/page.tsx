@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/merge-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/merge-pdf', 'en-US': 'https://vorzapdf.com/en/tools/merge-pdf' },
   },
   openGraph: {
     title: tool.title,

@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/compress-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/compress-pdf', 'en-US': 'https://vorzapdf.com/en/tools/compress-pdf' },
   },
   openGraph: {
     title: tool.title,

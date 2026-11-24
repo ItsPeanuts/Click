@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import PDFSummarizer from './Summarizer'
+import AiToolGate from '@/components/AiToolGate'
 import ToolPageContent from '@/components/ToolPageContent'
 import JsonLd from '@/components/JsonLd'
 import { toolsContent } from '@/lib/tools-content'
@@ -11,7 +12,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/summarize-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/summarize-pdf', 'en-US': 'https://vorzapdf.com/en/tools/summarize-pdf' },
   },
   openGraph: {
     title: tool.title,
@@ -58,7 +58,7 @@ export default function SummarizePDFPage() {
     <>
       <JsonLd data={[howToSchema, faqSchema, breadcrumbSchema]} />
       <div className="max-w-4xl mx-auto px-4 py-12">
-        <PDFSummarizer />
+        <AiToolGate><PDFSummarizer /></AiToolGate>
         <ToolPageContent content={tool} />
       </div>
     </>

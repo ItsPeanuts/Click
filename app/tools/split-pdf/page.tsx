@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/split-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/split-pdf', 'en-US': 'https://vorzapdf.com/en/tools/split-pdf' },
   },
   openGraph: {
     title: tool.title,

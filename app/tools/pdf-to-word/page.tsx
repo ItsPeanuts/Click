@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/pdf-to-word',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/pdf-to-word', 'en-US': 'https://vorzapdf.com/en/tools/pdf-to-word' },
   },
   openGraph: {
     title: tool.title,

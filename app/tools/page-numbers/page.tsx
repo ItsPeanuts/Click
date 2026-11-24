@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/page-numbers',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/page-numbers', 'en-US': 'https://vorzapdf.com/en/tools/page-numbers' },
   },
   openGraph: {
     title: tool.title,

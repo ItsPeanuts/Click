@@ -41,9 +41,25 @@ const translations = {
 
   // Hero
   'hero.badge': { nl: 'AI-aangedreven PDF bewerking · Geen registratie nodig', en: 'AI-powered PDF editing · No signup needed' },
-  'hero.title1': { nl: 'Bewerk elke PDF.', en: 'Edit any PDF.' },
-  'hero.title2': { nl: 'Gewoon beschrijven.', en: 'Just describe it.' },
+  'hero.title1': { nl: 'PDF bewerken met AI', en: 'Edit PDFs with AI' },
+  'hero.title2': { nl: 'gewoon beschrijven wat je wilt', en: 'just describe what you want' },
   'hero.subtitle': { nl: 'Tekst vervangen, toevoegen, verwijderen of samenvatten — vertel de AI gewoon wat je wilt in gewone taal.', en: 'Replace text, add content, remove elements, or summarize — just tell the AI what to do in plain language.' },
+
+  // Homepage uitleg + FAQ (SEO)
+  'home.about.title': { nl: 'PDF bewerken en converteren met AI', en: 'Edit and convert PDFs with AI' },
+  'home.about.p1': { nl: 'VorzaPDF is een complete set PDF-tools die je direct in je browser gebruikt: bestanden samenvoegen, comprimeren, converteren naar Word of JPG, pagina’s verwijderen en meer. Daarnaast bewerk je de inhoud van een PDF met AI door simpelweg te beschrijven wat je wilt veranderen.', en: 'VorzaPDF is a complete set of PDF tools you use right in your browser: merge files, compress, convert to Word or JPG, remove pages and more. On top of that you can edit the contents of a PDF with AI by simply describing what you want to change.' },
+  'home.about.p2': { nl: 'Je bestanden worden veilig verwerkt op servers in de EU en na afloop automatisch verwijderd. Voor de tools is geen registratie nodig, en voor organisaties is er een zakelijk abonnement met facturatie op bedrijfsnaam en een verwerkersovereenkomst.', en: 'Your files are processed securely on servers in the EU and deleted automatically afterwards. The tools need no signup, and for organisations there is a business plan with invoicing in your company name and a data processing agreement.' },
+  'home.faq.title': { nl: 'Veelgestelde vragen', en: 'Frequently asked questions' },
+  'home.faq.q1': { nl: 'Zijn de PDF-tools gratis?', en: 'Are the PDF tools free?' },
+  'home.faq.a1': { nl: 'Ja, je kunt elke dag gratis een bestand verwerken. Voor onbeperkt gebruik is er een voordelig abonnement of een creditbundel.', en: 'Yes, you can process one file for free every day. For unlimited use there is an affordable subscription or a credit bundle.' },
+  'home.faq.q2': { nl: 'Worden mijn bestanden bewaard?', en: 'Are my files stored?' },
+  'home.faq.a2': { nl: 'Nee. Bestanden worden na verwerking automatisch verwijderd (standaard binnen 24 uur) en op servers in de EU verwerkt.', en: 'No. Files are deleted automatically after processing (within 24 hours by default) and processed on servers in the EU.' },
+  'home.faq.q3': { nl: 'Wat kan de AI-editor?', en: 'What can the AI editor do?' },
+  'home.faq.a3': { nl: 'Tekst vervangen, toevoegen of verwijderen, afbeeldingen plaatsen en documenten samenvatten, gewoon door te beschrijven wat je wilt in gewone taal.', en: 'Replace, add or remove text, insert images and summarize documents, simply by describing what you want in plain language.' },
+  'home.faq.q4': { nl: 'Heb ik een account nodig?', en: 'Do I need an account?' },
+  'home.faq.a4': { nl: 'Nee, de tools werken zonder registratie. Een account is alleen nodig voor een betaald of zakelijk abonnement.', en: 'No, the tools work without signing up. An account is only needed for a paid or business plan.' },
+  'home.faq.q5': { nl: 'Kan ik VorzaPDF zakelijk gebruiken?', en: 'Can I use VorzaPDF for business?' },
+  'home.faq.a5': { nl: 'Ja, er zijn team- en organisatie-abonnementen met facturatie op bedrijfsnaam, btw-verlegging en een AVG-verwerkersovereenkomst.', en: 'Yes, there are team and organisation plans with invoicing in your company name, VAT reverse charge and a GDPR data processing agreement.' },
   'hero.lookingFor': { nl: 'Op zoek naar een specifieke tool?', en: 'Looking for a specific tool?' },
   'hero.browseAll': { nl: 'Bekijk alle tools', en: 'Browse all tools' },
   'hero.secure': { nl: 'Veilig', en: 'Secure' },

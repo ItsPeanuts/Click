@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/watermark-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/watermark-pdf', 'en-US': 'https://vorzapdf.com/en/tools/watermark-pdf' },
   },
   openGraph: {
     title: tool.title,

@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/rotate-pdf',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/rotate-pdf', 'en-US': 'https://vorzapdf.com/en/tools/rotate-pdf' },
   },
   openGraph: {
     title: tool.title,

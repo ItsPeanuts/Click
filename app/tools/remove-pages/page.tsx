@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: tool.description,
   alternates: {
     canonical: 'https://vorzapdf.com/tools/remove-pages',
-    languages: { 'nl-NL': 'https://vorzapdf.com/tools/remove-pages', 'en-US': 'https://vorzapdf.com/en/tools/remove-pages' },
   },
   openGraph: {
     title: tool.title,
