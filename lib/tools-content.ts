@@ -494,12 +494,12 @@ Ook handig voor het bewaren van bonnetjes en kwitanties voor je administratie. M
     slug: 'doc-to-pdf',
     nameNL: 'Word naar PDF',
     title: 'Word naar PDF Converteren — Gratis | VorzaPDF',
-    description: 'Converteer tekstbestanden en HTML naar PDF. Ideaal voor facturen en documenten. Snel, veilig en zonder registratie.',
+    description: 'Converteer Word-documenten (.docx, .doc) naar PDF met behoud van opmaak, lettertypes en afbeeldingen. Ook .txt en HTML. Snel, veilig en zonder registratie.',
     h1: 'Word naar PDF Converteren',
     steps: [
       {
         title: 'Upload je document',
-        description: 'Sleep je .txt of .html bestand naar het uploadveld of klik om te selecteren.',
+        description: 'Sleep je Word-document (.docx, .doc), .txt of .html bestand naar het uploadveld of klik om te selecteren.',
       },
       {
         title: 'Automatisch converteren',
@@ -777,6 +777,63 @@ Ook handig voor het vertalen van tekst in een PDF, het aanpassen van datums, of 
       { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
       { slug: 'pdf-to-word', name: 'PDF naar Word' },
       { slug: 'watermark-pdf', name: 'Watermerk op PDF' },
+    ],
+  },
+
+  'ocr-pdf': {
+    slug: 'ocr-pdf',
+    nameNL: 'PDF OCR (doorzoekbaar maken)',
+    title: 'PDF OCR: gescande PDF doorzoekbaar maken | VorzaPDF',
+    description:
+      'Maak een gescande PDF doorzoekbaar met OCR. Herkent Nederlandse en Engelse tekst zodat je kunt zoeken, kopiëren en selecteren. Gratis, veilig en zonder registratie.',
+    h1: 'Gescande PDF doorzoekbaar maken met OCR',
+    steps: [
+      {
+        title: 'Upload je gescande PDF',
+        description: 'Sleep je gescande PDF naar het uploadveld of klik om een bestand te selecteren.',
+      },
+      {
+        title: 'Automatische tekstherkenning',
+        description: 'VorzaPDF leest elke pagina met OCR en herkent de Nederlandse en Engelse tekst.',
+      },
+      {
+        title: 'Download de doorzoekbare PDF',
+        description: 'Download je PDF met een doorzoekbare tekstlaag. Je kunt nu zoeken, kopiëren en selecteren.',
+      },
+    ],
+    whenToUse: `Een gescande PDF is eigenlijk een afbeelding: je kunt de tekst niet selecteren, kopiëren of doorzoeken. Met OCR (optische tekstherkenning) zet VorzaPDF die afbeelding om in echte, doorzoekbare tekst, zonder dat het document er anders uitziet.
+
+Dit is onmisbaar voor gescande contracten, facturen, brieven en oude documenten. Na OCR kun je met Ctrl+F door het document zoeken, tekst kopiëren naar Word, en het bestand gebruiken in onze AI-tools zoals samenvatten.
+
+VorzaPDF herkent Nederlandse en Engelse tekst en legt een onzichtbare tekstlaag over de originele scan. De opmaak en afbeeldingen blijven behouden; alleen de doorzoekbaarheid komt erbij.`,
+    faq: [
+      {
+        question: 'Wat is OCR?',
+        answer:
+          'OCR staat voor optische tekstherkenning. Het herkent de letters in een gescande afbeelding en maakt er selecteerbare, doorzoekbare tekst van.',
+      },
+      {
+        question: 'Welke talen worden herkend?',
+        answer: 'VorzaPDF herkent Nederlandse en Engelse tekst in je gescande document.',
+      },
+      {
+        question: 'Blijft mijn document er hetzelfde uitzien?',
+        answer:
+          'Ja. De originele scan blijft zichtbaar; er komt alleen een onzichtbare tekstlaag overheen zodat je kunt zoeken en kopiëren.',
+      },
+      {
+        question: 'Hoeveel pagina\'s kan ik verwerken?',
+        answer: 'Je kunt scans tot 30 pagina\'s doorzoekbaar maken. Grotere bestanden kun je eerst splitsen.',
+      },
+      {
+        question: 'Worden mijn bestanden bewaard?',
+        answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.',
+      },
+    ],
+    relatedTools: [
+      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
+      { slug: 'pdf-to-word', name: 'PDF naar Word' },
+      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
     ],
   },
 }

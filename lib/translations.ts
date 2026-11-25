@@ -60,6 +60,11 @@ const translations = {
   'home.faq.a4': { nl: 'Nee, de tools werken zonder registratie. Een account is alleen nodig voor een betaald of zakelijk abonnement.', en: 'No, the tools work without signing up. An account is only needed for a paid or business plan.' },
   'home.faq.q5': { nl: 'Kan ik VorzaPDF zakelijk gebruiken?', en: 'Can I use VorzaPDF for business?' },
   'home.faq.a5': { nl: 'Ja, er zijn team- en organisatie-abonnementen met facturatie op bedrijfsnaam, btw-verlegging en een AVG-verwerkersovereenkomst.', en: 'Yes, there are team and organisation plans with invoicing in your company name, VAT reverse charge and a GDPR data processing agreement.' },
+
+  'nav.ocr': { nl: 'PDF OCR', en: 'PDF OCR' },
+  'nav.ocrDesc': { nl: 'Gescande PDF doorzoekbaar maken', en: 'Make a scanned PDF searchable' },
+  'tool.ocr': { nl: 'PDF OCR', en: 'PDF OCR' },
+  'tool.ocrDesc': { nl: 'Scan doorzoekbaar maken', en: 'Make a scan searchable' },
   'hero.lookingFor': { nl: 'Op zoek naar een specifieke tool?', en: 'Looking for a specific tool?' },
   'hero.browseAll': { nl: 'Bekijk alle tools', en: 'Browse all tools' },
   'hero.secure': { nl: 'Veilig', en: 'Secure' },

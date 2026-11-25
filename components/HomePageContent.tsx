@@ -49,6 +49,7 @@ export default function HomePageContent() {
         { href: '/tools/compress-pdf', title: t('tool.compressPdf'), desc: t('tool.compressPdfDesc'), icon: 'M9 9V4.5M9 9H4.5M9 9L3.75 3.75M9 15v4.5M9 15H4.5M9 15l-5.25 5.25M15 9h4.5M15 9V4.5M15 9l5.25-5.25M15 15h4.5M15 15v4.5m0-4.5l5.25 5.25' },
         { href: '/tools/watermark-pdf', title: t('tool.watermark'), desc: t('tool.watermarkDesc'), icon: 'M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3zM6 6h.008v.008H6V6z' },
         { href: '/tools/page-numbers', title: t('tool.pageNumbers'), desc: t('tool.pageNumbersDesc'), icon: 'M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25' },
+        { href: '/tools/ocr-pdf', title: t('tool.ocr'), desc: t('tool.ocrDesc'), icon: 'M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z' },
       ],
     },
   ]
