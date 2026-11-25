@@ -318,6 +318,24 @@ export default function HomePageContent() {
           ))}
         </div>
       </section>
+
+      {/* Zakelijk strip */}
+      <section className="px-4 py-12 bg-gray-50 border-t border-gray-100">
+        <div className="max-w-3xl mx-auto text-center">
+          <h2 className="text-xl font-bold mb-2">Zakelijk gebruiken?</h2>
+          <p className="text-gray-600 text-sm mb-5">
+            Voor administratiekantoren, accountants, scholen en meer: team-accounts met facturatie op bedrijfsnaam en AVG-afspraken.
+          </p>
+          <div className="flex gap-3 justify-center flex-wrap">
+            <Link href="/zakelijk" className="bg-teal-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-teal-700">
+              VorzaPDF voor organisaties
+            </Link>
+            <Link href="/voor-accountants" className="border border-gray-300 font-semibold px-5 py-2.5 rounded-lg hover:bg-white">
+              Voor accountants
+            </Link>
+          </div>
+        </div>
+      </section>
     </div>
   )
 }

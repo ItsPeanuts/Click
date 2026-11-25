@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Terms of Service | VorzaPDF',
   description: 'Terms of service for VorzaPDF.',
+  alternates: { canonical: 'https://vorzapdf.com/terms' },
 }
 
 export default function TermsPage() {

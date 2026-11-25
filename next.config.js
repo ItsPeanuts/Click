@@ -34,6 +34,14 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Old /en homepage -> NL homepage
+      { source: '/en', destination: '/', permanent: true },
+      // Old /en/tools/* -> Dutch tool URLs
+      ...Object.entries(TOOL_SLUG_REDIRECTS).map(([en, nl]) => ({
+        source: `/en/tools/${en}`,
+        destination: `/tools/${nl}`,
+        permanent: true,
+      })),
       // Old English tool URLs -> Dutch (also catches /tools/watermark legacy)
       ...Object.entries(TOOL_SLUG_REDIRECTS).map(([en, nl]) => ({
         source: `/tools/${en}`,
@@ -41,6 +49,8 @@ const nextConfig = {
         permanent: true,
       })),
       { source: '/tools/watermark', destination: '/tools/pdf-watermerk', permanent: true },
+      // Catch-all for any other /en/* path -> NL homepage (must be last)
+      { source: '/en/:path*', destination: '/', permanent: true },
     ]
   },
 }

@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Privacy Policy | VorzaPDF',
   description: 'Privacy policy for VorzaPDF. We respect your data.',
+  alternates: { canonical: 'https://vorzapdf.com/privacy' },
 }
 
 export default function PrivacyPage() {

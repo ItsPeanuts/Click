@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/login', '/api/*', '/admin/*'],
+      disallow: ['/login', '/api/*', '/admin/*', '/organisatie'],
     },
     sitemap: 'https://vorzapdf.com/sitemap.xml',
   }
