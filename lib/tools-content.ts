@@ -836,6 +836,195 @@ VorzaPDF herkent Nederlandse en Engelse tekst en legt een onzichtbare tekstlaag 
       { slug: 'compress-pdf', name: 'PDF Comprimeren' },
     ],
   },
+
+  'ppt-to-pdf': {
+    slug: 'ppt-to-pdf',
+    nameNL: 'PowerPoint naar PDF',
+    title: 'PowerPoint naar PDF | VorzaPDF',
+    description: 'Zet een PowerPoint-presentatie (.pptx, .ppt) om naar PDF met behoud van opmaak, lettertypes en afbeeldingen. Gratis, veilig en zonder registratie.',
+    h1: 'PowerPoint naar PDF converteren',
+    steps: [
+      { title: 'Upload je presentatie', description: 'Sleep je .pptx of .ppt bestand naar het uploadveld of klik om te selecteren.' },
+      { title: 'Automatisch converteren', description: 'VorzaPDF zet elke dia netjes om naar een pagina in de PDF.' },
+      { title: 'Download de PDF', description: 'Download je PDF. De opmaak, lettertypes en afbeeldingen blijven behouden.' },
+    ],
+    whenToUse: `PowerPoint naar PDF omzetten is handig wanneer je een presentatie wilt delen zonder dat de ontvanger PowerPoint nodig heeft. Een PDF ziet er op elk apparaat hetzelfde uit en kan niet per ongeluk worden aangepast.
+
+Ideaal voor het rondsturen van handouts, het uploaden van presentaties naar portalen, of het archiveren van dia's in een universeel formaat. VorzaPDF behoudt de opmaak, kleuren en afbeeldingen van je originele presentatie.`,
+    faq: [
+      { question: 'Blijft de opmaak behouden?', answer: 'Ja, lettertypes, kleuren, afbeeldingen en de indeling van je dia\'s blijven behouden in de PDF.' },
+      { question: 'Welke formaten kan ik uploaden?', answer: 'Je kunt .pptx, .ppt en .odp presentaties uploaden.' },
+      { question: 'Wordt elke dia een pagina?', answer: 'Ja, elke dia wordt een aparte pagina in de PDF.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'doc-to-pdf', name: 'Word naar PDF' },
+      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
+      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+    ],
+  },
+
+  'protect-pdf': {
+    slug: 'protect-pdf',
+    nameNL: 'PDF beveiligen met wachtwoord',
+    title: 'PDF beveiligen met wachtwoord | VorzaPDF',
+    description: 'Beveilig een PDF met een wachtwoord (256-bit versleuteling). Alleen wie het wachtwoord kent kan het document openen. Gratis, veilig en zonder registratie.',
+    h1: 'PDF beveiligen met een wachtwoord',
+    steps: [
+      { title: 'Upload je PDF', description: 'Sleep je PDF naar het uploadveld of klik om een bestand te selecteren.' },
+      { title: 'Kies een wachtwoord', description: 'Vul het wachtwoord in dat nodig is om de PDF te openen.' },
+      { title: 'Download de beveiligde PDF', description: 'Download je met een wachtwoord versleutelde PDF.' },
+    ],
+    whenToUse: `Een PDF beveiligen met een wachtwoord is belangrijk bij het versturen van vertrouwelijke documenten, zoals contracten, loonstroken, medische gegevens of financiële overzichten. Zonder het wachtwoord kan niemand het bestand openen.
+
+VorzaPDF versleutelt je PDF met sterke 256-bit AES-versleuteling. Deel het wachtwoord via een apart kanaal (bijvoorbeeld telefonisch) voor de beste beveiliging.`,
+    faq: [
+      { question: 'Hoe sterk is de beveiliging?', answer: 'We gebruiken 256-bit AES-versleuteling, de standaard voor veilige PDF-beveiliging.' },
+      { question: 'Wat als ik mijn wachtwoord vergeet?', answer: 'Zonder het wachtwoord kan de PDF niet geopend worden. Bewaar het wachtwoord goed.' },
+      { question: 'Kan ik het wachtwoord later verwijderen?', answer: 'Ja, met de tool PDF ontgrendelen kun je het wachtwoord er weer afhalen.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'unlock-pdf', name: 'PDF ontgrendelen' },
+      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
+      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+    ],
+  },
+
+  'unlock-pdf': {
+    slug: 'unlock-pdf',
+    nameNL: 'PDF ontgrendelen',
+    title: 'PDF ontgrendelen: wachtwoord verwijderen | VorzaPDF',
+    description: 'Verwijder het wachtwoord van een PDF die je mag openen. Vul het huidige wachtwoord in en download een PDF zonder beveiliging. Gratis, veilig en zonder registratie.',
+    h1: 'Wachtwoord van een PDF verwijderen',
+    steps: [
+      { title: 'Upload je beveiligde PDF', description: 'Sleep je met wachtwoord beveiligde PDF naar het uploadveld.' },
+      { title: 'Vul het wachtwoord in', description: 'Geef het huidige wachtwoord op waarmee de PDF geopend wordt.' },
+      { title: 'Download de ontgrendelde PDF', description: 'Download je PDF zonder wachtwoordbeveiliging.' },
+    ],
+    whenToUse: `Een PDF ontgrendelen is handig als je telkens een wachtwoord moet invoeren voor een document dat je zelf mag openen, bijvoorbeeld een bankafschrift of een beveiligde factuur. Na het verwijderen van het wachtwoord open je het bestand voortaan direct.
+
+Je hebt het huidige wachtwoord nodig om de beveiliging te verwijderen. VorzaPDF kan geen wachtwoorden kraken van documenten waar je geen toegang toe hebt.`,
+    faq: [
+      { question: 'Heb ik het wachtwoord nodig?', answer: 'Ja, je moet het huidige wachtwoord kennen. We kunnen geen onbekende wachtwoorden kraken.' },
+      { question: 'Kan ik elk beveiligd PDF ontgrendelen?', answer: 'Alleen PDF\'s waarvan je het wachtwoord kent en die je mag openen.' },
+      { question: 'Is dit legaal?', answer: 'Ja, zolang je zelf toegang hebt tot het document en het wachtwoord kent.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'protect-pdf', name: 'PDF beveiligen met wachtwoord' },
+      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
+    ],
+  },
+
+  'translate-pdf': {
+    slug: 'translate-pdf',
+    nameNL: 'PDF vertalen met AI',
+    title: 'PDF vertalen met AI | VorzaPDF',
+    description: 'Vertaal een PDF met AI naar het Engels, Duits, Frans, Spaans en meer. Snel een leesbare vertaling in een nieuw PDF-bestand. Gratis, veilig en zonder registratie.',
+    h1: 'PDF vertalen met AI',
+    steps: [
+      { title: 'Upload je PDF', description: 'Sleep je PDF naar het uploadveld of klik om een bestand te selecteren.' },
+      { title: 'Kies de taal', description: 'Selecteer de taal waarnaar je het document wilt vertalen.' },
+      { title: 'Download de vertaling', description: 'Download een nieuw PDF-bestand met de vertaalde tekst.' },
+    ],
+    whenToUse: `PDF vertalen is handig wanneer je een document in een vreemde taal snel wilt begrijpen, of juist een Nederlands document wilt delen met een buitenlandse collega of klant. De AI leest de tekst uit je PDF en levert een vlotte vertaling.
+
+Ideaal voor contracten, handleidingen, rapporten en brieven. Je krijgt de vertaling als een nieuw PDF-bestand terug, zodat je het meteen kunt lezen of doorsturen.`,
+    faq: [
+      { question: 'Naar welke talen kan ik vertalen?', answer: 'Onder andere Engels, Nederlands, Duits, Frans, Spaans, Italiaans en Portugees.' },
+      { question: 'Wordt de opmaak behouden?', answer: 'De tekst wordt vertaald en in een nette PDF gezet. Complexe opmaak en afbeeldingen worden niet overgenomen.' },
+      { question: 'Hoe goed is de vertaling?', answer: 'De vertaling wordt gemaakt met geavanceerde AI en is doorgaans vloeiend en nauwkeurig voor zakelijke teksten.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, bestanden worden direct na verwerking verwijderd. De tekst wordt met Zero Data Retention verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
+      { slug: 'edit-pdf', name: 'PDF bewerken met AI' },
+      { slug: 'pdf-to-word', name: 'PDF naar Word' },
+    ],
+  },
+
+  'pdf-to-excel': {
+    slug: 'pdf-to-excel',
+    nameNL: 'PDF naar Excel',
+    title: 'PDF naar Excel: tabellen omzetten | VorzaPDF',
+    description: 'Zet tabellen uit een PDF om naar een Excel-bestand (.xlsx) met AI. Ideaal voor facturen, overzichten en cijfers. Gratis, veilig en zonder registratie.',
+    h1: 'PDF naar Excel converteren',
+    steps: [
+      { title: 'Upload je PDF', description: 'Sleep je PDF met tabellen of cijfers naar het uploadveld.' },
+      { title: 'AI leest de tabellen', description: 'De AI herkent de tabelgegevens in je document.' },
+      { title: 'Download het Excel-bestand', description: 'Download een .xlsx-bestand dat je direct in Excel kunt openen.' },
+    ],
+    whenToUse: `PDF naar Excel omzetten is onmisbaar wanneer je met cijfers uit een PDF verder wilt rekenen. Denk aan bankafschriften, facturen, prijslijsten of rapporten: in plaats van alles over te typen, haalt de AI de tabelgegevens eruit en zet ze in een Excel-bestand.
+
+Zo kun je de gegevens sorteren, filteren en gebruiken in formules. Ideaal voor boekhouders, administraties en iedereen die met data uit PDF-documenten werkt.`,
+    faq: [
+      { question: 'Welke gegevens worden omgezet?', answer: 'De AI herkent tabellen en gestructureerde gegevens en zet die om naar rijen en kolommen in Excel.' },
+      { question: 'Werkt het met gescande PDF\'s?', answer: 'Maak gescande PDF\'s eerst doorzoekbaar met onze OCR-tool; daarna kun je ze naar Excel omzetten.' },
+      { question: 'Is het resultaat altijd perfect?', answer: 'Bij nette tabellen is het resultaat erg goed. Controleer bij complexe layouts altijd even of alles klopt.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, bestanden worden direct na verwerking verwijderd. De tekst wordt met Zero Data Retention verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'pdf-to-word', name: 'PDF naar Word' },
+      { slug: 'ocr-pdf', name: 'PDF OCR' },
+      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
+    ],
+  },
+
+  'chat-pdf': {
+    slug: 'chat-pdf',
+    nameNL: 'Chat met PDF',
+    title: 'Chat met je PDF: vragen stellen aan een PDF | VorzaPDF',
+    description: 'Stel vragen aan je PDF met AI en krijg direct antwoord op basis van de inhoud. Ideaal voor lange rapporten en contracten. Gratis, veilig en zonder registratie.',
+    h1: 'Chat met je PDF',
+    steps: [
+      { title: 'Upload je PDF', description: 'Sleep je PDF naar het uploadveld of klik om een bestand te selecteren.' },
+      { title: 'Stel je vraag', description: 'Typ je vraag in gewone taal, bijvoorbeeld over een bedrag of een clausule.' },
+      { title: 'Krijg direct antwoord', description: 'De AI antwoordt op basis van de inhoud van jouw document.' },
+    ],
+    whenToUse: `Chatten met een PDF is ideaal voor lange documenten waarin je snel iets wilt opzoeken: een contract, een handleiding, een jaarverslag of een studieboek. In plaats van alles door te lezen, stel je gewoon je vraag.
+
+De AI baseert het antwoord uitsluitend op de inhoud van jouw PDF. Zo vind je in seconden de bepaling, het bedrag of de uitleg die je zoekt, zonder eindeloos te scrollen.`,
+    faq: [
+      { question: 'Waarop baseert de AI het antwoord?', answer: 'Uitsluitend op de tekst in jouw geüploade PDF. Staat iets niet in het document, dan geeft de AI dat eerlijk aan.' },
+      { question: 'Kan ik meerdere vragen stellen?', answer: 'Ja, je kunt een gesprek voeren en doorvragen over hetzelfde document.' },
+      { question: 'Werkt het met gescande PDF\'s?', answer: 'Maak gescande PDF\'s eerst doorzoekbaar met onze OCR-tool, daarna kun je ermee chatten.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, bestanden worden direct na verwerking verwijderd. De tekst wordt met Zero Data Retention verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
+      { slug: 'translate-pdf', name: 'PDF vertalen met AI' },
+      { slug: 'edit-pdf', name: 'PDF bewerken met AI' },
+    ],
+  },
+
+  'sign-pdf': {
+    slug: 'sign-pdf',
+    nameNL: 'PDF ondertekenen',
+    title: 'PDF ondertekenen: handtekening zetten | VorzaPDF',
+    description: 'Onderteken een PDF online: teken je handtekening en plaats hem op het document. Snel en gratis, zonder printen of scannen. Veilig en zonder registratie.',
+    h1: 'PDF ondertekenen',
+    steps: [
+      { title: 'Upload je PDF', description: 'Kies de PDF die je wilt ondertekenen.' },
+      { title: 'Teken je handtekening', description: 'Zet je handtekening met de muis of je vinger in het tekenvak.' },
+      { title: 'Download de ondertekende PDF', description: 'Download de PDF met je handtekening erop.' },
+    ],
+    whenToUse: `Een PDF ondertekenen zonder printen en scannen scheelt veel tijd. Of het nu gaat om een contract, een offerte, een toestemmingsformulier of een brief: je zet je handtekening direct online en stuurt het document meteen door.
+
+Je tekent je handtekening met de muis of op een touchscreen met je vinger. VorzaPDF plaatst de handtekening op de gekozen pagina en levert een nette, ondertekende PDF op.`,
+    faq: [
+      { question: 'Is dit een rechtsgeldige handtekening?', answer: 'Het is een eenvoudige (handgeschreven) handtekening op het document. Voor een gekwalificeerde digitale handtekening met certificaat is aparte software nodig.' },
+      { question: 'Waar komt mijn handtekening te staan?', answer: 'Je kiest of de handtekening op de eerste, de laatste of alle pagina\'s komt, rechtsonderaan.' },
+      { question: 'Werkt het op mobiel?', answer: 'Ja, op een touchscreen teken je je handtekening gewoon met je vinger.' },
+      { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
+    ],
+    relatedTools: [
+      { slug: 'protect-pdf', name: 'PDF beveiligen met wachtwoord' },
+      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
+      { slug: 'doc-to-pdf', name: 'Word naar PDF' },
+    ],
+  },
 }
 
 // Helper to get all tool slugs

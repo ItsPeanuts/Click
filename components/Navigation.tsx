@@ -18,6 +18,8 @@ export default function Navigation() {
         { href: '/tools/pdf-to-jpg', label: t('nav.pdfToJpg'), desc: t('nav.pdfToJpgDesc') },
         { href: '/tools/jpg-to-pdf', label: t('nav.jpgToPdf'), desc: t('nav.jpgToPdfDesc') },
         { href: '/tools/doc-to-pdf', label: t('nav.docToPdf'), desc: t('nav.docToPdfDesc') },
+        { href: '/tools/ppt-to-pdf', label: t('nav.ppt'), desc: t('nav.pptDesc') },
+        { href: '/tools/pdf-to-excel', label: t('nav.pdfToExcel'), desc: t('nav.pdfToExcelDesc') },
       ],
     },
     {
@@ -38,6 +40,9 @@ export default function Navigation() {
         { href: '/tools/watermark', label: t('nav.watermark'), desc: t('nav.watermarkDesc') },
         { href: '/tools/page-numbers', label: t('nav.pageNumbers'), desc: t('nav.pageNumbersDesc') },
         { href: '/tools/ocr-pdf', label: t('nav.ocr'), desc: t('nav.ocrDesc') },
+        { href: '/tools/protect-pdf', label: t('nav.protect'), desc: t('nav.protectDesc') },
+        { href: '/tools/unlock-pdf', label: t('nav.unlock'), desc: t('nav.unlockDesc') },
+        { href: '/tools/sign-pdf', label: t('nav.sign'), desc: t('nav.signDesc') },
       ],
     },
     {
@@ -46,6 +51,8 @@ export default function Navigation() {
       tools: [
         { href: '/tools/edit-pdf', label: t('nav.aiEditor'), desc: t('nav.aiEditorDesc') },
         { href: '/tools/summarize-pdf', label: t('nav.aiSummarizer'), desc: t('nav.aiSummarizerDesc') },
+        { href: '/tools/translate-pdf', label: t('nav.translate'), desc: t('nav.translateDesc') },
+        { href: '/tools/chat-pdf', label: t('nav.chat'), desc: t('nav.chatDesc') },
       ],
     },
   ]
