@@ -1,9 +1,19 @@
 'use client'
 
 import { useState } from 'react'
+import { usePathname } from 'next/navigation'
+
+// Business/organisation pages never show the consumer VorzaIQ referral banner.
+const BUSINESS_PREFIXES = [
+  '/zakelijk', '/voor-', '/organisatie', '/proef',
+  '/admin', '/verwerkersovereenkomst', '/gegevensverwerking',
+]
 
 export default function VorzaIQBanner() {
   const [collapsed, setCollapsed] = useState(false)
+  const pathname = usePathname()
+
+  if (pathname && BUSINESS_PREFIXES.some((p) => pathname.startsWith(p))) return null
 
   if (collapsed) {
     return (

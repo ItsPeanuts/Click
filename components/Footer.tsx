@@ -12,6 +12,7 @@ export default function Footer() {
           <p>&copy; {new Date().getFullYear()} {t('footer.copyright')}</p>
           <div className="flex gap-6 flex-wrap justify-center">
             <a href="/zakelijk" className="hover:text-gray-800">Zakelijk</a>
+            <a href="/blog" className="hover:text-gray-800">Blog</a>
             <a href="/verwerkersovereenkomst" className="hover:text-gray-800">Verwerkersovereenkomst</a>
             <a href="/privacy" className="hover:text-gray-800">{t('footer.privacy')}</a>
             <a href="/terms" className="hover:text-gray-800">{t('footer.terms')}</a>
