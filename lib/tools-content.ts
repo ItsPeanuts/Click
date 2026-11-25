@@ -27,7 +27,7 @@ export interface ToolContent {
 
 export const toolsContent: Record<string, ToolContent> = {
   'merge-pdf': {
-    slug: 'merge-pdf',
+    slug: 'pdf-samenvoegen',
     nameNL: 'PDF Samenvoegen',
     title: 'PDF Samenvoegen — Gratis Online | VorzaPDF',
     description: 'Voeg meerdere PDF-bestanden samen tot één document. Snel, veilig en zonder registratie. Upload je bestanden en download direct het resultaat.',
@@ -78,14 +78,14 @@ Ook voor sollicitaties is PDF samenvoegen handig: combineer je cv, motivatiebrie
       },
     ],
     relatedTools: [
-      { slug: 'split-pdf', name: 'PDF Splitsen' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
-      { slug: 'remove-pages', name: 'Pagina\'s Verwijderen' },
+      { slug: 'pdf-splitsen', name: 'PDF Splitsen' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
+      { slug: 'pdf-paginas-verwijderen', name: 'Pagina\'s Verwijderen' },
     ],
   },
 
   'split-pdf': {
-    slug: 'split-pdf',
+    slug: 'pdf-splitsen',
     nameNL: 'PDF Splitsen',
     title: 'PDF Splitsen — Gratis Online | VorzaPDF',
     description: 'Splits een PDF in losse pagina\'s. Elke pagina wordt een apart PDF-bestand, gebundeld in een ZIP. Snel en veilig, zonder installatie.',
@@ -136,14 +136,14 @@ Ook handig als je een gescand document hebt ontvangen met meerdere pagina's en j
       },
     ],
     relatedTools: [
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'remove-pages', name: 'Pagina\'s Verwijderen' },
-      { slug: 'rotate-pdf', name: 'PDF Draaien' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-paginas-verwijderen', name: 'Pagina\'s Verwijderen' },
+      { slug: 'pdf-draaien', name: 'PDF Draaien' },
     ],
   },
 
   'compress-pdf': {
-    slug: 'compress-pdf',
+    slug: 'pdf-comprimeren',
     nameNL: 'PDF Comprimeren',
     title: 'PDF Comprimeren — Gratis Online | VorzaPDF',
     description: 'Verklein je PDF-bestand met behoud van kwaliteit. Ideaal voor e-mail bijlagen en uploads. Snel, veilig en zonder registratie.',
@@ -194,14 +194,14 @@ Ook handig voor het opslaan van gescande documenten. Scans van hoge kwaliteit zi
       },
     ],
     relatedTools: [
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'pdf-to-jpg', name: 'PDF naar JPG' },
-      { slug: 'watermark-pdf', name: 'Watermerk op PDF' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-naar-jpg', name: 'PDF naar JPG' },
+      { slug: 'pdf-watermerk', name: 'Watermerk op PDF' },
     ],
   },
 
   'rotate-pdf': {
-    slug: 'rotate-pdf',
+    slug: 'pdf-draaien',
     nameNL: 'PDF Draaien',
     title: 'PDF Draaien — Gratis Online | VorzaPDF',
     description: 'Draai alle pagina\'s van je PDF 90°, 180° of 270°. Handig voor gescande documenten die verkeerd staan. Snel en gratis.',
@@ -252,14 +252,14 @@ Ook nuttig voor formulieren van de overheid of officiële documenten die je moet
       },
     ],
     relatedTools: [
-      { slug: 'remove-pages', name: 'Pagina\'s Verwijderen' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
-      { slug: 'edit-pdf', name: 'PDF Bewerken met AI' },
+      { slug: 'pdf-paginas-verwijderen', name: 'Pagina\'s Verwijderen' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
+      { slug: 'pdf-bewerken', name: 'PDF Bewerken met AI' },
     ],
   },
 
   'remove-pages': {
-    slug: 'remove-pages',
+    slug: 'pdf-paginas-verwijderen',
     nameNL: 'Pagina\'s Verwijderen',
     title: 'Pagina\'s Verwijderen uit PDF — Gratis | VorzaPDF',
     description: 'Verwijder specifieke pagina\'s uit je PDF-bestand. Voer de paginanummers in en download het resultaat direct. Snel en gratis.',
@@ -310,14 +310,14 @@ Ook handig bij gescande documenten waar per ongeluk een verkeerde pagina is meeg
       },
     ],
     relatedTools: [
-      { slug: 'split-pdf', name: 'PDF Splitsen' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'rotate-pdf', name: 'PDF Draaien' },
+      { slug: 'pdf-splitsen', name: 'PDF Splitsen' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-draaien', name: 'PDF Draaien' },
     ],
   },
 
   'pdf-to-word': {
-    slug: 'pdf-to-word',
+    slug: 'pdf-naar-word',
     nameNL: 'PDF naar Word',
     title: 'PDF naar Word Converteren — Gratis | VorzaPDF',
     description: 'Converteer PDF naar bewerkbaar Word-document (.docx). Tekst en opmaak worden behouden. Snel, veilig en zonder registratie.',
@@ -368,14 +368,14 @@ Administratieve medewerkers gebruiken deze tool om gegevens uit PDF-formulieren 
       },
     ],
     relatedTools: [
-      { slug: 'doc-to-pdf', name: 'Word naar PDF' },
-      { slug: 'edit-pdf', name: 'PDF Bewerken met AI' },
-      { slug: 'summarize-pdf', name: 'PDF Samenvatten' },
+      { slug: 'word-naar-pdf', name: 'Word naar PDF' },
+      { slug: 'pdf-bewerken', name: 'PDF Bewerken met AI' },
+      { slug: 'pdf-samenvatten', name: 'PDF Samenvatten' },
     ],
   },
 
   'pdf-to-jpg': {
-    slug: 'pdf-to-jpg',
+    slug: 'pdf-naar-jpg',
     nameNL: 'PDF naar JPG',
     title: 'PDF naar JPG Converteren — Gratis | VorzaPDF',
     description: 'Converteer elke pagina van je PDF naar een JPG-afbeelding van hoge kwaliteit. Download alle afbeeldingen als ZIP. Snel en gratis.',
@@ -426,14 +426,14 @@ Ook nuttig bij het maken van previews of thumbnails van documenten, bijvoorbeeld
       },
     ],
     relatedTools: [
-      { slug: 'jpg-to-pdf', name: 'JPG naar PDF' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
-      { slug: 'split-pdf', name: 'PDF Splitsen' },
+      { slug: 'jpg-naar-pdf', name: 'JPG naar PDF' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
+      { slug: 'pdf-splitsen', name: 'PDF Splitsen' },
     ],
   },
 
   'jpg-to-pdf': {
-    slug: 'jpg-to-pdf',
+    slug: 'jpg-naar-pdf',
     nameNL: 'JPG naar PDF',
     title: 'JPG naar PDF Converteren — Gratis | VorzaPDF',
     description: 'Converteer JPG- en PNG-afbeeldingen naar een professioneel PDF-document. Meerdere foto\'s in één PDF. Snel, veilig en gratis.',
@@ -484,14 +484,14 @@ Ook handig voor het bewaren van bonnetjes en kwitanties voor je administratie. M
       },
     ],
     relatedTools: [
-      { slug: 'pdf-to-jpg', name: 'PDF naar JPG' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'pdf-naar-jpg', name: 'PDF naar JPG' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
     ],
   },
 
   'doc-to-pdf': {
-    slug: 'doc-to-pdf',
+    slug: 'word-naar-pdf',
     nameNL: 'Word naar PDF',
     title: 'Word naar PDF Converteren — Gratis | VorzaPDF',
     description: 'Converteer Word-documenten (.docx, .doc) naar PDF met behoud van opmaak, lettertypes en afbeeldingen. Ook .txt en HTML. Snel, veilig en zonder registratie.',
@@ -542,14 +542,14 @@ Ook handig voor het archiveren van teksten, notities of HTML-pagina's als PDF. Z
       },
     ],
     relatedTools: [
-      { slug: 'pdf-to-word', name: 'PDF naar Word' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-naar-word', name: 'PDF naar Word' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
     ],
   },
 
   'watermark-pdf': {
-    slug: 'watermark-pdf',
+    slug: 'pdf-watermerk',
     nameNL: 'Watermerk op PDF',
     title: 'Watermerk op PDF Zetten — Gratis | VorzaPDF',
     description: 'Voeg een tekst-watermerk toe aan elke pagina van je PDF. Bescherm je documenten tegen ongeoorloofd gebruik. Snel en gratis.',
@@ -600,14 +600,14 @@ Ook nuttig voor creatieve professionals die portfolio's of presentaties delen en
       },
     ],
     relatedTools: [
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
-      { slug: 'page-numbers', name: 'Paginanummers in PDF' },
-      { slug: 'rotate-pdf', name: 'PDF Draaien' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
+      { slug: 'pdf-paginanummers', name: 'Paginanummers in PDF' },
+      { slug: 'pdf-draaien', name: 'PDF Draaien' },
     ],
   },
 
   'page-numbers': {
-    slug: 'page-numbers',
+    slug: 'pdf-paginanummers',
     nameNL: 'Paginanummers in PDF',
     title: 'Paginanummers in PDF — Gratis | VorzaPDF',
     description: 'Voeg automatisch paginanummers toe aan je PDF. Kies boven- of onderkant. Ideaal voor rapporten en scripties. Snel en gratis.',
@@ -658,14 +658,14 @@ Ook handig voor het organiseren van vergaderstukken, notulen of juridische docum
       },
     ],
     relatedTools: [
-      { slug: 'watermark-pdf', name: 'Watermerk op PDF' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'pdf-watermerk', name: 'Watermerk op PDF' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
     ],
   },
 
   'summarize-pdf': {
-    slug: 'summarize-pdf',
+    slug: 'pdf-samenvatten',
     nameNL: 'PDF Samenvatten met AI',
     title: 'PDF Samenvatten met AI — Gratis | VorzaPDF',
     description: 'Laat AI je PDF samenvatten in seconden. Krijg de kernpunten en inzichten uit elk document. Snel, veilig en in het Nederlands.',
@@ -716,14 +716,14 @@ Studenten gebruiken deze tool om snel de kern van studiemateriaal te begrijpen v
       },
     ],
     relatedTools: [
-      { slug: 'edit-pdf', name: 'PDF Bewerken met AI' },
-      { slug: 'pdf-to-word', name: 'PDF naar Word' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'pdf-bewerken', name: 'PDF Bewerken met AI' },
+      { slug: 'pdf-naar-word', name: 'PDF naar Word' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
     ],
   },
 
   'edit-pdf': {
-    slug: 'edit-pdf',
+    slug: 'pdf-bewerken',
     nameNL: 'PDF Bewerken met AI',
     title: 'PDF Bewerken met AI — Gratis | VorzaPDF',
     description: 'Bewerk je PDF met AI. Tekst vervangen, toevoegen of verwijderen — vertel gewoon wat je wilt aanpassen. Snel en in het Nederlands.',
@@ -774,14 +774,14 @@ Ook handig voor het vertalen van tekst in een PDF, het aanpassen van datums, of 
       },
     ],
     relatedTools: [
-      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
-      { slug: 'pdf-to-word', name: 'PDF naar Word' },
-      { slug: 'watermark-pdf', name: 'Watermerk op PDF' },
+      { slug: 'pdf-samenvatten', name: 'PDF Samenvatten met AI' },
+      { slug: 'pdf-naar-word', name: 'PDF naar Word' },
+      { slug: 'pdf-watermerk', name: 'Watermerk op PDF' },
     ],
   },
 
   'ocr-pdf': {
-    slug: 'ocr-pdf',
+    slug: 'pdf-ocr',
     nameNL: 'PDF OCR (doorzoekbaar maken)',
     title: 'PDF OCR: gescande PDF doorzoekbaar maken | VorzaPDF',
     description:
@@ -831,14 +831,14 @@ VorzaPDF herkent Nederlandse en Engelse tekst en legt een onzichtbare tekstlaag 
       },
     ],
     relatedTools: [
-      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
-      { slug: 'pdf-to-word', name: 'PDF naar Word' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'pdf-samenvatten', name: 'PDF Samenvatten met AI' },
+      { slug: 'pdf-naar-word', name: 'PDF naar Word' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
     ],
   },
 
   'ppt-to-pdf': {
-    slug: 'ppt-to-pdf',
+    slug: 'powerpoint-naar-pdf',
     nameNL: 'PowerPoint naar PDF',
     title: 'PowerPoint naar PDF | VorzaPDF',
     description: 'Zet een PowerPoint-presentatie (.pptx, .ppt) om naar PDF met behoud van opmaak, lettertypes en afbeeldingen. Gratis, veilig en zonder registratie.',
@@ -858,14 +858,14 @@ Ideaal voor het rondsturen van handouts, het uploaden van presentaties naar port
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'doc-to-pdf', name: 'Word naar PDF' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'word-naar-pdf', name: 'Word naar PDF' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
     ],
   },
 
   'protect-pdf': {
-    slug: 'protect-pdf',
+    slug: 'pdf-beveiligen',
     nameNL: 'PDF beveiligen met wachtwoord',
     title: 'PDF beveiligen met wachtwoord | VorzaPDF',
     description: 'Beveilig een PDF met een wachtwoord (256-bit versleuteling). Alleen wie het wachtwoord kent kan het document openen. Gratis, veilig en zonder registratie.',
@@ -885,14 +885,14 @@ VorzaPDF versleutelt je PDF met sterke 256-bit AES-versleuteling. Deel het wacht
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'unlock-pdf', name: 'PDF ontgrendelen' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
+      { slug: 'pdf-ontgrendelen', name: 'PDF ontgrendelen' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
     ],
   },
 
   'unlock-pdf': {
-    slug: 'unlock-pdf',
+    slug: 'pdf-ontgrendelen',
     nameNL: 'PDF ontgrendelen',
     title: 'PDF ontgrendelen: wachtwoord verwijderen | VorzaPDF',
     description: 'Verwijder het wachtwoord van een PDF die je mag openen. Vul het huidige wachtwoord in en download een PDF zonder beveiliging. Gratis, veilig en zonder registratie.',
@@ -912,14 +912,14 @@ Je hebt het huidige wachtwoord nodig om de beveiliging te verwijderen. VorzaPDF 
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'protect-pdf', name: 'PDF beveiligen met wachtwoord' },
-      { slug: 'compress-pdf', name: 'PDF Comprimeren' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
+      { slug: 'pdf-beveiligen', name: 'PDF beveiligen met wachtwoord' },
+      { slug: 'pdf-comprimeren', name: 'PDF Comprimeren' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
     ],
   },
 
   'translate-pdf': {
-    slug: 'translate-pdf',
+    slug: 'pdf-vertalen',
     nameNL: 'PDF vertalen met AI',
     title: 'PDF vertalen met AI | VorzaPDF',
     description: 'Vertaal een PDF met AI naar het Engels, Duits, Frans, Spaans en meer. Snel een leesbare vertaling in een nieuw PDF-bestand. Gratis, veilig en zonder registratie.',
@@ -939,14 +939,14 @@ Ideaal voor contracten, handleidingen, rapporten en brieven. Je krijgt de vertal
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, bestanden worden direct na verwerking verwijderd. De tekst wordt met Zero Data Retention verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
-      { slug: 'edit-pdf', name: 'PDF bewerken met AI' },
-      { slug: 'pdf-to-word', name: 'PDF naar Word' },
+      { slug: 'pdf-samenvatten', name: 'PDF Samenvatten met AI' },
+      { slug: 'pdf-bewerken', name: 'PDF bewerken met AI' },
+      { slug: 'pdf-naar-word', name: 'PDF naar Word' },
     ],
   },
 
   'pdf-to-excel': {
-    slug: 'pdf-to-excel',
+    slug: 'pdf-naar-excel',
     nameNL: 'PDF naar Excel',
     title: 'PDF naar Excel: tabellen omzetten | VorzaPDF',
     description: 'Zet tabellen uit een PDF om naar een Excel-bestand (.xlsx) met AI. Ideaal voor facturen, overzichten en cijfers. Gratis, veilig en zonder registratie.',
@@ -966,14 +966,14 @@ Zo kun je de gegevens sorteren, filteren en gebruiken in formules. Ideaal voor b
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, bestanden worden direct na verwerking verwijderd. De tekst wordt met Zero Data Retention verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'pdf-to-word', name: 'PDF naar Word' },
-      { slug: 'ocr-pdf', name: 'PDF OCR' },
-      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
+      { slug: 'pdf-naar-word', name: 'PDF naar Word' },
+      { slug: 'pdf-ocr', name: 'PDF OCR' },
+      { slug: 'pdf-samenvatten', name: 'PDF Samenvatten met AI' },
     ],
   },
 
   'chat-pdf': {
-    slug: 'chat-pdf',
+    slug: 'chat-met-pdf',
     nameNL: 'Chat met PDF',
     title: 'Chat met je PDF: vragen stellen aan een PDF | VorzaPDF',
     description: 'Stel vragen aan je PDF met AI en krijg direct antwoord op basis van de inhoud. Ideaal voor lange rapporten en contracten. Gratis, veilig en zonder registratie.',
@@ -993,14 +993,14 @@ De AI baseert het antwoord uitsluitend op de inhoud van jouw PDF. Zo vind je in 
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, bestanden worden direct na verwerking verwijderd. De tekst wordt met Zero Data Retention verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'summarize-pdf', name: 'PDF Samenvatten met AI' },
-      { slug: 'translate-pdf', name: 'PDF vertalen met AI' },
-      { slug: 'edit-pdf', name: 'PDF bewerken met AI' },
+      { slug: 'pdf-samenvatten', name: 'PDF Samenvatten met AI' },
+      { slug: 'pdf-vertalen', name: 'PDF vertalen met AI' },
+      { slug: 'pdf-bewerken', name: 'PDF bewerken met AI' },
     ],
   },
 
   'sign-pdf': {
-    slug: 'sign-pdf',
+    slug: 'pdf-ondertekenen',
     nameNL: 'PDF ondertekenen',
     title: 'PDF ondertekenen: handtekening zetten | VorzaPDF',
     description: 'Onderteken een PDF online: teken je handtekening en plaats hem op het document. Snel en gratis, zonder printen of scannen. Veilig en zonder registratie.',
@@ -1020,12 +1020,13 @@ Je tekent je handtekening met de muis of op een touchscreen met je vinger. Vorza
       { question: 'Worden mijn bestanden bewaard?', answer: 'Nee, alle bestanden worden direct na verwerking automatisch verwijderd en in de EU verwerkt.' },
     ],
     relatedTools: [
-      { slug: 'protect-pdf', name: 'PDF beveiligen met wachtwoord' },
-      { slug: 'merge-pdf', name: 'PDF Samenvoegen' },
-      { slug: 'doc-to-pdf', name: 'Word naar PDF' },
+      { slug: 'pdf-beveiligen', name: 'PDF beveiligen met wachtwoord' },
+      { slug: 'pdf-samenvoegen', name: 'PDF Samenvoegen' },
+      { slug: 'word-naar-pdf', name: 'Word naar PDF' },
     ],
   },
 }
 
-// Helper to get all tool slugs
-export const allToolSlugs = Object.keys(toolsContent)
+// Helper to get all tool URL slugs (Dutch). The object keys stay English
+// (= API endpoint ids); the `slug` field is the public Dutch URL.
+export const allToolSlugs = Object.values(toolsContent).map((t) => t.slug)

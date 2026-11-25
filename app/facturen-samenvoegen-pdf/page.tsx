@@ -14,7 +14,7 @@ export default function FacturenSamenvoegen() {
       canonical="https://vorzapdf.com/facturen-samenvoegen-pdf"
       title="Facturen samenvoegen tot één PDF"
       intro="Bundel al je losse facturen in één overzichtelijk PDF-bestand, klaar voor je boekhouder, declaratie of administratie."
-      cta={{ href: '/tools/merge-pdf', label: 'Facturen samenvoegen' }}
+      cta={{ href: '/tools/pdf-samenvoegen', label: 'Facturen samenvoegen' }}
       paragraphs={[
         'Aan het eind van de maand of het kwartaal heb je vaak tientallen losse facturen: PDF\'s uit je mailbox, downloads van leveranciers en bonnetjes. In plaats van ze los aan te leveren, voeg je ze samen tot één nette PDF.',
         'Dat scheelt je boekhouder tijd en voorkomt dat er iets zoekraakt. Je kunt de volgorde bepalen, pagina\'s verwijderen en er zelfs paginanummers in zetten.',

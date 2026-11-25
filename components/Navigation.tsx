@@ -14,45 +14,45 @@ export default function Navigation() {
       label: t('nav.convert'),
       color: 'text-red-500',
       tools: [
-        { href: '/tools/pdf-to-word', label: t('nav.pdfToWord'), desc: t('nav.pdfToWordDesc') },
-        { href: '/tools/pdf-to-jpg', label: t('nav.pdfToJpg'), desc: t('nav.pdfToJpgDesc') },
-        { href: '/tools/jpg-to-pdf', label: t('nav.jpgToPdf'), desc: t('nav.jpgToPdfDesc') },
-        { href: '/tools/doc-to-pdf', label: t('nav.docToPdf'), desc: t('nav.docToPdfDesc') },
-        { href: '/tools/ppt-to-pdf', label: t('nav.ppt'), desc: t('nav.pptDesc') },
-        { href: '/tools/pdf-to-excel', label: t('nav.pdfToExcel'), desc: t('nav.pdfToExcelDesc') },
+        { href: '/tools/pdf-naar-word', label: t('nav.pdfToWord'), desc: t('nav.pdfToWordDesc') },
+        { href: '/tools/pdf-naar-jpg', label: t('nav.pdfToJpg'), desc: t('nav.pdfToJpgDesc') },
+        { href: '/tools/jpg-naar-pdf', label: t('nav.jpgToPdf'), desc: t('nav.jpgToPdfDesc') },
+        { href: '/tools/word-naar-pdf', label: t('nav.docToPdf'), desc: t('nav.docToPdfDesc') },
+        { href: '/tools/powerpoint-naar-pdf', label: t('nav.ppt'), desc: t('nav.pptDesc') },
+        { href: '/tools/pdf-naar-excel', label: t('nav.pdfToExcel'), desc: t('nav.pdfToExcelDesc') },
       ],
     },
     {
       label: t('nav.organize'),
       color: 'text-blue-500',
       tools: [
-        { href: '/tools/merge-pdf', label: t('nav.mergePdf'), desc: t('nav.mergePdfDesc') },
-        { href: '/tools/split-pdf', label: t('nav.splitPdf'), desc: t('nav.splitPdfDesc') },
-        { href: '/tools/rotate-pdf', label: t('nav.rotatePdf'), desc: t('nav.rotatePdfDesc') },
-        { href: '/tools/remove-pages', label: t('nav.removePages'), desc: t('nav.removePagesDesc') },
+        { href: '/tools/pdf-samenvoegen', label: t('nav.mergePdf'), desc: t('nav.mergePdfDesc') },
+        { href: '/tools/pdf-splitsen', label: t('nav.splitPdf'), desc: t('nav.splitPdfDesc') },
+        { href: '/tools/pdf-draaien', label: t('nav.rotatePdf'), desc: t('nav.rotatePdfDesc') },
+        { href: '/tools/pdf-paginas-verwijderen', label: t('nav.removePages'), desc: t('nav.removePagesDesc') },
       ],
     },
     {
       label: t('nav.enhance'),
       color: 'text-violet-500',
       tools: [
-        { href: '/tools/compress-pdf', label: t('nav.compressPdf'), desc: t('nav.compressPdfDesc') },
-        { href: '/tools/watermark', label: t('nav.watermark'), desc: t('nav.watermarkDesc') },
-        { href: '/tools/page-numbers', label: t('nav.pageNumbers'), desc: t('nav.pageNumbersDesc') },
-        { href: '/tools/ocr-pdf', label: t('nav.ocr'), desc: t('nav.ocrDesc') },
-        { href: '/tools/protect-pdf', label: t('nav.protect'), desc: t('nav.protectDesc') },
-        { href: '/tools/unlock-pdf', label: t('nav.unlock'), desc: t('nav.unlockDesc') },
-        { href: '/tools/sign-pdf', label: t('nav.sign'), desc: t('nav.signDesc') },
+        { href: '/tools/pdf-comprimeren', label: t('nav.compressPdf'), desc: t('nav.compressPdfDesc') },
+        { href: '/tools/pdf-watermerk', label: t('nav.watermark'), desc: t('nav.watermarkDesc') },
+        { href: '/tools/pdf-paginanummers', label: t('nav.pageNumbers'), desc: t('nav.pageNumbersDesc') },
+        { href: '/tools/pdf-ocr', label: t('nav.ocr'), desc: t('nav.ocrDesc') },
+        { href: '/tools/pdf-beveiligen', label: t('nav.protect'), desc: t('nav.protectDesc') },
+        { href: '/tools/pdf-ontgrendelen', label: t('nav.unlock'), desc: t('nav.unlockDesc') },
+        { href: '/tools/pdf-ondertekenen', label: t('nav.sign'), desc: t('nav.signDesc') },
       ],
     },
     {
       label: t('nav.ai'),
       color: 'text-teal-500',
       tools: [
-        { href: '/tools/edit-pdf', label: t('nav.aiEditor'), desc: t('nav.aiEditorDesc') },
-        { href: '/tools/summarize-pdf', label: t('nav.aiSummarizer'), desc: t('nav.aiSummarizerDesc') },
-        { href: '/tools/translate-pdf', label: t('nav.translate'), desc: t('nav.translateDesc') },
-        { href: '/tools/chat-pdf', label: t('nav.chat'), desc: t('nav.chatDesc') },
+        { href: '/tools/pdf-bewerken', label: t('nav.aiEditor'), desc: t('nav.aiEditorDesc') },
+        { href: '/tools/pdf-samenvatten', label: t('nav.aiSummarizer'), desc: t('nav.aiSummarizerDesc') },
+        { href: '/tools/pdf-vertalen', label: t('nav.translate'), desc: t('nav.translateDesc') },
+        { href: '/tools/chat-met-pdf', label: t('nav.chat'), desc: t('nav.chatDesc') },
       ],
     },
   ]
@@ -152,7 +152,7 @@ export default function Navigation() {
             {t('nav.login')}
           </Link>
           <Link
-            href="/tools/edit-pdf"
+            href="/tools/pdf-bewerken"
             className="inline-flex items-center gap-1.5 bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors"
           >
           <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -228,7 +228,7 @@ export default function Navigation() {
               Zakelijk
             </Link>
             <Link
-              href="/tools/edit-pdf"
+              href="/tools/pdf-bewerken"
               onClick={() => setMenuOpen(false)}
               className="bg-teal-600 text-white text-sm font-semibold px-4 py-2 rounded-lg"
             >

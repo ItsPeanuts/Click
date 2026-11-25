@@ -14,7 +14,7 @@ export default function PdfVerkleinenEmail() {
       canonical="https://vorzapdf.com/pdf-verkleinen-voor-email"
       title="PDF verkleinen voor e-mail"
       intro="Is je PDF te groot om te mailen? Comprimeer het bestand zodat het binnen de bijlagelimiet van je mailprovider past."
-      cta={{ href: '/tools/compress-pdf', label: 'PDF verkleinen' }}
+      cta={{ href: '/tools/pdf-comprimeren', label: 'PDF verkleinen' }}
       paragraphs={[
         'De meeste mailproviders weigeren bijlagen groter dan 10 tot 25 MB. Vooral gescande documenten en presentaties met afbeeldingen lopen snel op. Met compressie krijg je het bestand terug binnen de limiet.',
         'VorzaPDF verkleint je PDF met behoud van leesbaarheid, zodat de ontvanger alles gewoon kan lezen. Ideaal voor offertes, rapporten en scans die je snel wilt versturen.',

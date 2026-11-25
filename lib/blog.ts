@@ -26,7 +26,7 @@ export const blogPosts: BlogPost[] = [
       { heading: 'Stap voor stap', body: 'Upload je gescande PDF bij de OCR-tool, wacht tot de tekstherkenning klaar is en download de doorzoekbare PDF. Het document ziet er hetzelfde uit, maar je kunt nu zoeken, kopiëren en selecteren.' },
       { heading: 'Wat je er daarna mee kunt', body: 'Een doorzoekbare PDF kun je gebruiken in andere tools: samenvatten met AI, vertalen, of omzetten naar Word of Excel. Zo haal je veel meer uit je gescande documenten.' },
     ],
-    cta: { href: '/tools/ocr-pdf', label: 'Gescande PDF doorzoekbaar maken' },
+    cta: { href: '/tools/pdf-ocr', label: 'Gescande PDF doorzoekbaar maken' },
   },
   {
     slug: 'pdf-samenvoegen-mac-iphone',
@@ -41,7 +41,7 @@ export const blogPosts: BlogPost[] = [
       { heading: 'Op de iPhone', body: 'Ook op je iPhone werkt het in de browser. Tik op het uploadveld, kies je PDF\'s uit Bestanden of iCloud, voeg ze samen en bewaar het resultaat terug in Bestanden. Handig als je onderweg snel iets moet regelen.' },
       { heading: 'Veilig en gratis', body: 'Je bestanden worden veilig in de EU verwerkt en na afloop automatisch verwijderd. Je kunt dagelijks gratis een bestand verwerken.' },
     ],
-    cta: { href: '/tools/merge-pdf', label: 'PDF samenvoegen' },
+    cta: { href: '/tools/pdf-samenvoegen', label: 'PDF samenvoegen' },
   },
   {
     slug: 'veilig-pdf-bewerken-avg',
